@@ -1,0 +1,6 @@
+@LKM01_Dzaky_HostAddress = http://localhost:5102
+
+GET {{LKM01_Dzaky_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
